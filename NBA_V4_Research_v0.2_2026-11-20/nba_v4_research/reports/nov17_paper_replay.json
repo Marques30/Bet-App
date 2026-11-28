@@ -1,0 +1,181 @@
+{
+  "version": "V4 research 0.2",
+  "asof_date_et": "2026-11-16",
+  "training_games": 197,
+  "last_trained_game": "2026-11-15",
+  "status": "PAPER_ONLY_ABSTAIN",
+  "player_effects_estimated": false,
+  "score_scenario_is_experimental": true,
+  "legs": [
+    {
+      "label": "Bulls-Cavaliers OVER 229.5",
+      "forecasts": {
+        "V2_20_day": {
+          "p": 0.805175662288657,
+          "predicted_away": 119.5,
+          "predicted_home": 127.1,
+          "predicted_total": 246.6
+        },
+        "V3_45_day": {
+          "p": 0.8226858962484664,
+          "predicted_away": 119.1,
+          "predicted_home": 127.7,
+          "predicted_total": 246.8
+        },
+        "V4_50_50": {
+          "p": 0.8139307792685617,
+          "model_disagreement_pp": 1.75,
+          "p_range_not_confidence_interval": [
+            0.805175662288657,
+            0.8226858962484664
+          ]
+        }
+      },
+      "coherent_mixture_p": 0.81494
+    },
+    {
+      "label": "76ers-Nets UNDER 240.5",
+      "forecasts": {
+        "V2_20_day": {
+          "p": 0.7484420831303341,
+          "predicted_away": 114.8,
+          "predicted_home": 112.4,
+          "predicted_total": 227.3
+        },
+        "V3_45_day": {
+          "p": 0.7795981768961935,
+          "predicted_away": 114.6,
+          "predicted_home": 111.6,
+          "predicted_total": 226.2
+        },
+        "V4_50_50": {
+          "p": 0.7640201300132639,
+          "model_disagreement_pp": 3.12,
+          "p_range_not_confidence_interval": [
+            0.7484420831303341,
+            0.7795981768961935
+          ]
+        }
+      },
+      "coherent_mixture_p": 0.74689
+    },
+    {
+      "label": "Spurs win vs Pistons",
+      "forecasts": {
+        "V2_20_day": {
+          "p": 0.7365544008188085,
+          "predicted_away": 108.1,
+          "predicted_home": 119.2,
+          "predicted_total": 227.3
+        },
+        "V3_45_day": {
+          "p": 0.7140882960977357,
+          "predicted_away": 108.6,
+          "predicted_home": 118.0,
+          "predicted_total": 226.6
+        },
+        "V4_50_50": {
+          "p": 0.7253213484582721,
+          "model_disagreement_pp": 2.25,
+          "p_range_not_confidence_interval": [
+            0.7140882960977357,
+            0.7365544008188085
+          ]
+        }
+      },
+      "coherent_mixture_p": 0.73294
+    },
+    {
+      "label": "Lakers win vs Hornets",
+      "forecasts": {
+        "V2_20_day": {
+          "p": 0.8357456657462016,
+          "predicted_away": 101.3,
+          "predicted_home": 118.3,
+          "predicted_total": 219.6
+        },
+        "V3_45_day": {
+          "p": 0.8468719384785967,
+          "predicted_away": 101.2,
+          "predicted_home": 118.2,
+          "predicted_total": 219.4
+        },
+        "V4_50_50": {
+          "p": 0.8413088021123991,
+          "model_disagreement_pp": 1.11,
+          "p_range_not_confidence_interval": [
+            0.8357456657462016,
+            0.8468719384785967
+          ]
+        }
+      },
+      "coherent_mixture_p": 0.84528
+    }
+  ],
+  "gates": [
+    "FUTURE_DAY_RECHECK_REQUIRED: Spurs win vs Pistons",
+    "FUTURE_DAY_RECHECK_REQUIRED: Lakers win vs Hornets",
+    "NO_PLAYER_OR_PACE_SNAPSHOT",
+    "UNVERIFIED_EXECUTABLE_QUOTE",
+    "MISSING_VALID_QUOTE_TIMESTAMP",
+    "NO_PROSPECTIVE_CALIBRATION_OR_MARKET_EDGE_PROOF"
+  ],
+  "price_math": {
+    "gross_breakeven_probability": 0.398525,
+    "note": "Illustrative arithmetic only; price not verified, no edge established."
+  },
+  "joint_model_mixture_simulation": {
+    "n": 18000,
+    "seed": 20261120,
+    "per_leg": [
+      {
+        "p": 0.81494,
+        "mc_se": 0.00289,
+        "mc_95_interval_only": [
+          0.80927,
+          0.82062
+        ]
+      },
+      {
+        "p": 0.74689,
+        "mc_se": 0.00324,
+        "mc_95_interval_only": [
+          0.74054,
+          0.75324
+        ]
+      },
+      {
+        "p": 0.73294,
+        "mc_se": 0.0033,
+        "mc_95_interval_only": [
+          0.72648,
+          0.73941
+        ]
+      },
+      {
+        "p": 0.84528,
+        "mc_se": 0.0027,
+        "mc_95_interval_only": [
+          0.83999,
+          0.85056
+        ]
+      }
+    ],
+    "joint": {
+      "p": 0.37789,
+      "mc_se": 0.00361,
+      "mc_95_interval_only": [
+        0.37081,
+        0.38497
+      ]
+    },
+    "unique_games": 4,
+    "limitations": [
+      "Exploratory mixture probabilities, NOT calibrated expected returns",
+      "MC interval excludes model/data and feature uncertainty",
+      "Simulated ties use a simple, uncalibrated overtime approximation",
+      "Unverified feature scenarios cannot establish a causal effect"
+    ]
+  },
+  "unvalidated_feature_scenario": "DISABLED: missing or invalid point-in-time sourced feature inputs"
+}

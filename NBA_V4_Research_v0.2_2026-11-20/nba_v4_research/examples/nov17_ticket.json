@@ -1,0 +1,42 @@
+{
+  "asof_date_et": "2026-11-16",
+  "note": "Historical November 16/17 four-leg ticket; this is a retrospective research example, not a live wager.",
+  "quote": {
+    "cost": 3875.49,
+    "payout": 9724.58,
+    "fees": 0
+  },
+  "legs": [
+    {
+      "label": "Bulls-Cavaliers OVER 229.5",
+      "away": "Bulls",
+      "home": "Cavaliers",
+      "type": "total_over",
+      "line": 229.5,
+      "tipoff_et": "2026-11-16T19:00:00-05:00"
+    },
+    {
+      "label": "76ers-Nets UNDER 240.5",
+      "away": "76ers",
+      "home": "Nets",
+      "type": "total_under",
+      "line": 240.5,
+      "tipoff_et": "2026-11-16T19:30:00-05:00"
+    },
+    {
+      "label": "Spurs win vs Pistons",
+      "away": "Pistons",
+      "home": "Spurs",
+      "type": "home_win",
+      "tipoff_et": "2026-11-17T20:00:00-05:00"
+    },
+    {
+      "label": "Lakers win vs Hornets",
+      "away": "Hornets",
+      "home": "Lakers",
+      "type": "home_win",
+      "tipoff_et": "2026-11-17T23:00:00-05:00"
+    }
+  ],
+  "forecast_at_et": "2026-11-16T17:00:00-05:00"
+}

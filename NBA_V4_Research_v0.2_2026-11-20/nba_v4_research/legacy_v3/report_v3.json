@@ -1,0 +1,109 @@
+{
+  "version": "3.0.0-research",
+  "status": "NOT VALIDATED FOR REAL-MONEY PROFITABILITY",
+  "asof_data_through": "2026-11-15 ET",
+  "data_n_games": 197,
+  "development_games": 160,
+  "chronological_audit_games": 37,
+  "development_cutoff": "2026-11-10",
+  "model_candidates_cv": {
+    "original_like": {
+      "objective": 0.17313,
+      "games": 104,
+      "point_mae": 9.782
+    },
+    "steady": {
+      "objective": 0.17293,
+      "games": 104,
+      "point_mae": 9.773
+    },
+    "steady_with_rest": {
+      "objective": 0.17387,
+      "games": 104,
+      "point_mae": 9.812
+    },
+    "fast_with_rest": {
+      "objective": 0.1742,
+      "games": 104,
+      "point_mae": 9.834
+    },
+    "conservative_rest": {
+      "objective": 0.17532,
+      "games": 104,
+      "point_mae": 9.852
+    }
+  },
+  "selected_candidate": {
+    "name": "steady",
+    "half_life": 45,
+    "team_prior_sd": 7,
+    "use_rest": false
+  },
+  "development_only_residual_sd": 12.364,
+  "development_only_within_game_residual_corr": 0.18,
+  "holdout_results": {
+    "n_games": 37,
+    "n_game_dates": 5,
+    "mae_model_points": 9.38,
+    "mae_baseline_points": 10.258,
+    "by_market": {
+      "home_win": {
+        "n": 37,
+        "brier_model": 0.1968,
+        "brier_baseline": 0.2515,
+        "delta_baseline_minus_model": 0.0547,
+        "log_loss_model": 0.583,
+        "log_loss_baseline": 0.6962,
+        "observed_rate": 0.514,
+        "mean_model_probability": 0.468
+      },
+      "team": {
+        "n": 296,
+        "brier_model": 0.1418,
+        "brier_baseline": 0.1559,
+        "delta_baseline_minus_model": 0.0141,
+        "log_loss_model": 0.4455,
+        "log_loss_baseline": 0.4861,
+        "observed_rate": 0.608,
+        "mean_model_probability": 0.648
+      },
+      "total": {
+        "n": 111,
+        "brier_model": 0.141,
+        "brier_baseline": 0.1572,
+        "delta_baseline_minus_model": 0.0162,
+        "log_loss_model": 0.4468,
+        "log_loss_baseline": 0.4846,
+        "observed_rate": 0.577,
+        "mean_model_probability": 0.623
+      }
+    }
+  },
+  "holdout_elo_benchmark": {
+    "n": 37,
+    "brier": 0.2074,
+    "log_loss": 0.6058
+  },
+  "holdout_date_block_bootstrap_95pct_brier_gain_intervals": {
+    "home_win": [
+      -0.0108,
+      0.1205
+    ],
+    "team": [
+      0.0032,
+      0.0239
+    ],
+    "total": [
+      -0.0068,
+      0.0339
+    ]
+  },
+  "development_caveat": "Hyperparameters compared on this season before holdout. Later game results may already have been seen in broader conversation. This is not a pristine preregistered prospective trial.",
+  "missing_inputs": [
+    "Archived executable Kalshi prices and fees",
+    "Verified pre-tipoff injuries and confirmed lineups",
+    "2025-26 and earlier scores for independent-season evaluation",
+    "Possessions-based pace features",
+    "True prospective holdout beyond current date"
+  ]
+}

@@ -1,0 +1,532 @@
+{
+  "holdout_games": 25,
+  "holdout_dates": 3,
+  "status": "RETROSPECTIVE_ALREADY_SEEN_NOT_PROSPECTIVE",
+  "test_start_exclusive": "2026-11-15",
+  "test_end_inclusive": "2026-11-18",
+  "warning": "Retrospective, previously inspected game outcomes; few dates, correlated labels and noisy calibration. Not a real-money signal.",
+  "definitions": "All models trained on identical scores strictly earlier than each tested game date. Fixed 50/50 weights not fitted on holdout.",
+  "markets": {
+    "home_win": {
+      "V2_20_day": {
+        "games": 25,
+        "brier": 0.2868,
+        "log_loss": 0.776,
+        "mean_predicted": 0.5312,
+        "observed_rate": 0.36,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 7,
+            "forecast_mean": 0.316,
+            "observed_mean": 0.429
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 8,
+            "forecast_mean": 0.49,
+            "observed_mean": 0.375
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 8,
+            "forecast_mean": 0.689,
+            "observed_mean": 0.25
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 2,
+            "forecast_mean": 0.82,
+            "observed_mean": 0.5
+          }
+        ]
+      },
+      "V3_45_day": {
+        "games": 25,
+        "brier": 0.2863,
+        "log_loss": 0.7745,
+        "mean_predicted": 0.5299,
+        "observed_rate": 0.36,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 7,
+            "forecast_mean": 0.305,
+            "observed_mean": 0.429
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 8,
+            "forecast_mean": 0.489,
+            "observed_mean": 0.375
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 8,
+            "forecast_mean": 0.694,
+            "observed_mean": 0.25
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 2,
+            "forecast_mean": 0.825,
+            "observed_mean": 0.5
+          }
+        ]
+      },
+      "V4_50_50": {
+        "games": 25,
+        "brier": 0.2865,
+        "log_loss": 0.7751,
+        "mean_predicted": 0.5305,
+        "observed_rate": 0.36,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 7,
+            "forecast_mean": 0.311,
+            "observed_mean": 0.429
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 8,
+            "forecast_mean": 0.489,
+            "observed_mean": 0.375
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 8,
+            "forecast_mean": 0.691,
+            "observed_mean": 0.25
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 2,
+            "forecast_mean": 0.823,
+            "observed_mean": 0.5
+          }
+        ]
+      }
+    },
+    "total_over": {
+      "V2_20_day": {
+        "games": 25,
+        "brier": 0.1989,
+        "log_loss": 0.5839,
+        "mean_predicted": 0.4915,
+        "observed_rate": 0.48,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 6,
+            "forecast_mean": 0.299,
+            "observed_mean": 0.167
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 12,
+            "forecast_mean": 0.478,
+            "observed_mean": 0.417
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 6,
+            "forecast_mean": 0.659,
+            "observed_mean": 0.833
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 1,
+            "forecast_mean": 0.805,
+            "observed_mean": 1.0
+          }
+        ]
+      },
+      "V3_45_day": {
+        "games": 25,
+        "brier": 0.201,
+        "log_loss": 0.588,
+        "mean_predicted": 0.4879,
+        "observed_rate": 0.48,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 7,
+            "forecast_mean": 0.307,
+            "observed_mean": 0.286
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 11,
+            "forecast_mean": 0.476,
+            "observed_mean": 0.364
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 6,
+            "forecast_mean": 0.664,
+            "observed_mean": 0.833
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 1,
+            "forecast_mean": 0.823,
+            "observed_mean": 1.0
+          }
+        ]
+      },
+      "V4_50_50": {
+        "games": 25,
+        "brier": 0.1999,
+        "log_loss": 0.5858,
+        "mean_predicted": 0.4897,
+        "observed_rate": 0.48,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 6,
+            "forecast_mean": 0.297,
+            "observed_mean": 0.167
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 12,
+            "forecast_mean": 0.474,
+            "observed_mean": 0.417
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 6,
+            "forecast_mean": 0.66,
+            "observed_mean": 0.833
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 1,
+            "forecast_mean": 0.814,
+            "observed_mean": 1.0
+          }
+        ]
+      }
+    },
+    "total_under": {
+      "V2_20_day": {
+        "games": 25,
+        "brier": 0.1323,
+        "log_loss": 0.4303,
+        "mean_predicted": 0.704,
+        "observed_rate": 0.76,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 1,
+            "forecast_mean": 0.376,
+            "observed_mean": 0.0
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 4,
+            "forecast_mean": 0.534,
+            "observed_mean": 0.5
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 14,
+            "forecast_mean": 0.712,
+            "observed_mean": 0.786
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 6,
+            "forecast_mean": 0.854,
+            "observed_mean": 1.0
+          }
+        ]
+      },
+      "V3_45_day": {
+        "games": 25,
+        "brier": 0.1307,
+        "log_loss": 0.4245,
+        "mean_predicted": 0.7173,
+        "observed_rate": 0.76,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 1,
+            "forecast_mean": 0.365,
+            "observed_mean": 0.0
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 4,
+            "forecast_mean": 0.539,
+            "observed_mean": 0.5
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 13,
+            "forecast_mean": 0.724,
+            "observed_mean": 0.769
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 7,
+            "forecast_mean": 0.857,
+            "observed_mean": 1.0
+          }
+        ]
+      },
+      "V4_50_50": {
+        "games": 25,
+        "brier": 0.1314,
+        "log_loss": 0.4272,
+        "mean_predicted": 0.7107,
+        "observed_rate": 0.76,
+        "calibration_bins": [
+          {
+            "range": [
+              0.2,
+              0.4
+            ],
+            "n": 1,
+            "forecast_mean": 0.371,
+            "observed_mean": 0.0
+          },
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 4,
+            "forecast_mean": 0.537,
+            "observed_mean": 0.5
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 14,
+            "forecast_mean": 0.721,
+            "observed_mean": 0.786
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 6,
+            "forecast_mean": 0.859,
+            "observed_mean": 1.0
+          }
+        ]
+      }
+    },
+    "away_points_under": {
+      "V2_20_day": {
+        "games": 25,
+        "brier": 0.1799,
+        "log_loss": 0.5383,
+        "mean_predicted": 0.8129,
+        "observed_rate": 0.76,
+        "calibration_bins": [
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 1,
+            "forecast_mean": 0.577,
+            "observed_mean": 1.0
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 8,
+            "forecast_mean": 0.693,
+            "observed_mean": 0.625
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 16,
+            "forecast_mean": 0.888,
+            "observed_mean": 0.812
+          }
+        ]
+      },
+      "V3_45_day": {
+        "games": 25,
+        "brier": 0.183,
+        "log_loss": 0.5469,
+        "mean_predicted": 0.8256,
+        "observed_rate": 0.76,
+        "calibration_bins": [
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 1,
+            "forecast_mean": 0.587,
+            "observed_mean": 1.0
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 8,
+            "forecast_mean": 0.708,
+            "observed_mean": 0.625
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 16,
+            "forecast_mean": 0.899,
+            "observed_mean": 0.812
+          }
+        ]
+      },
+      "V4_50_50": {
+        "games": 25,
+        "brier": 0.1814,
+        "log_loss": 0.5423,
+        "mean_predicted": 0.8192,
+        "observed_rate": 0.76,
+        "calibration_bins": [
+          {
+            "range": [
+              0.4,
+              0.6
+            ],
+            "n": 1,
+            "forecast_mean": 0.582,
+            "observed_mean": 1.0
+          },
+          {
+            "range": [
+              0.6,
+              0.8
+            ],
+            "n": 8,
+            "forecast_mean": 0.7,
+            "observed_mean": 0.625
+          },
+          {
+            "range": [
+              0.8,
+              1.0
+            ],
+            "n": 16,
+            "forecast_mean": 0.894,
+            "observed_mean": 0.812
+          }
+        ]
+      }
+    }
+  }
+}

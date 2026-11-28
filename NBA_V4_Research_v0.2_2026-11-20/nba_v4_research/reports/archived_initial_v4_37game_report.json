@@ -1,0 +1,88 @@
+{
+  "holdout_games": 37,
+  "holdout_dates": 5,
+  "status": "RETROSPECTIVE_ALREADY_SEEN_NOT_PROSPECTIVE",
+  "definitions": "All models trained on identical scores strictly earlier than each tested game date. Fixed 50/50 weights not fitted on holdout.",
+  "markets": {
+    "home_win": {
+      "V2_20_day": {
+        "games": 37,
+        "brier": 0.1945,
+        "mean_predicted": 0.4707,
+        "observed_rate": 0.5135
+      },
+      "V3_45_day": {
+        "games": 37,
+        "brier": 0.1968,
+        "mean_predicted": 0.4685,
+        "observed_rate": 0.5135
+      },
+      "V4_50_50": {
+        "games": 37,
+        "brier": 0.1956,
+        "mean_predicted": 0.4696,
+        "observed_rate": 0.5135
+      }
+    },
+    "total_over": {
+      "V2_20_day": {
+        "games": 37,
+        "brier": 0.208,
+        "mean_predicted": 0.4465,
+        "observed_rate": 0.4595
+      },
+      "V3_45_day": {
+        "games": 37,
+        "brier": 0.2081,
+        "mean_predicted": 0.4456,
+        "observed_rate": 0.4595
+      },
+      "V4_50_50": {
+        "games": 37,
+        "brier": 0.208,
+        "mean_predicted": 0.446,
+        "observed_rate": 0.4595
+      }
+    },
+    "total_under": {
+      "V2_20_day": {
+        "games": 37,
+        "brier": 0.1923,
+        "mean_predicted": 0.7369,
+        "observed_rate": 0.6486
+      },
+      "V3_45_day": {
+        "games": 37,
+        "brier": 0.1945,
+        "mean_predicted": 0.7467,
+        "observed_rate": 0.6486
+      },
+      "V4_50_50": {
+        "games": 37,
+        "brier": 0.1934,
+        "mean_predicted": 0.7418,
+        "observed_rate": 0.6486
+      }
+    },
+    "away_points_under": {
+      "V2_20_day": {
+        "games": 37,
+        "brier": 0.1208,
+        "mean_predicted": 0.8015,
+        "observed_rate": 0.8649
+      },
+      "V3_45_day": {
+        "games": 37,
+        "brier": 0.1204,
+        "mean_predicted": 0.8114,
+        "observed_rate": 0.8649
+      },
+      "V4_50_50": {
+        "games": 37,
+        "brier": 0.1206,
+        "mean_predicted": 0.8064,
+        "observed_rate": 0.8649
+      }
+    }
+  }
+}

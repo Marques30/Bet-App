@@ -1,0 +1,128 @@
+{
+  "version": "V4 research prototype 0.1",
+  "asof_date_et": "2026-11-16",
+  "training_games": 197,
+  "last_trained_game": "2026-11-15",
+  "status": "PAPER_ONLY_ABSTAIN",
+  "player_effects_estimated": false,
+  "legs": [
+    {
+      "label": "Bulls-Cavaliers OVER 229.5",
+      "forecasts": {
+        "V2_20_day": {
+          "p": 0.805175662288657,
+          "predicted_away": 119.5,
+          "predicted_home": 127.1,
+          "predicted_total": 246.6
+        },
+        "V3_45_day": {
+          "p": 0.8226858962484664,
+          "predicted_away": 119.1,
+          "predicted_home": 127.7,
+          "predicted_total": 246.8
+        },
+        "V4_50_50": {
+          "p": 0.8139307792685617,
+          "model_disagreement_pp": 1.75,
+          "p_range_not_confidence_interval": [
+            0.805175662288657,
+            0.8226858962484664
+          ]
+        }
+      }
+    },
+    {
+      "label": "76ers-Nets UNDER 240.5",
+      "forecasts": {
+        "V2_20_day": {
+          "p": 0.7484420831303341,
+          "predicted_away": 114.8,
+          "predicted_home": 112.4,
+          "predicted_total": 227.3
+        },
+        "V3_45_day": {
+          "p": 0.7795981768961935,
+          "predicted_away": 114.6,
+          "predicted_home": 111.6,
+          "predicted_total": 226.2
+        },
+        "V4_50_50": {
+          "p": 0.7640201300132639,
+          "model_disagreement_pp": 3.12,
+          "p_range_not_confidence_interval": [
+            0.7484420831303341,
+            0.7795981768961935
+          ]
+        }
+      }
+    },
+    {
+      "label": "Spurs win vs Pistons",
+      "forecasts": {
+        "V2_20_day": {
+          "p": 0.7365544008188085,
+          "predicted_away": 108.1,
+          "predicted_home": 119.2,
+          "predicted_total": 227.3
+        },
+        "V3_45_day": {
+          "p": 0.7140882960977357,
+          "predicted_away": 108.6,
+          "predicted_home": 118.0,
+          "predicted_total": 226.6
+        },
+        "V4_50_50": {
+          "p": 0.7253213484582721,
+          "model_disagreement_pp": 2.25,
+          "p_range_not_confidence_interval": [
+            0.7140882960977357,
+            0.7365544008188085
+          ]
+        }
+      }
+    },
+    {
+      "label": "Lakers win vs Hornets",
+      "forecasts": {
+        "V2_20_day": {
+          "p": 0.8357456657462016,
+          "predicted_away": 101.3,
+          "predicted_home": 118.3,
+          "predicted_total": 219.6
+        },
+        "V3_45_day": {
+          "p": 0.8468719384785967,
+          "predicted_away": 101.2,
+          "predicted_home": 118.2,
+          "predicted_total": 219.4
+        },
+        "V4_50_50": {
+          "p": 0.8413088021123991,
+          "model_disagreement_pp": 1.11,
+          "p_range_not_confidence_interval": [
+            0.8357456657462016,
+            0.8468719384785967
+          ]
+        }
+      }
+    }
+  ],
+  "gates": [
+    "MISSING_VERIFIED_PLAYER_REVIEW: 76ers",
+    "MISSING_VERIFIED_PLAYER_REVIEW: Bulls",
+    "MISSING_VERIFIED_PLAYER_REVIEW: Cavaliers",
+    "MISSING_VERIFIED_PLAYER_REVIEW: Hornets",
+    "MISSING_VERIFIED_PLAYER_REVIEW: Lakers",
+    "MISSING_VERIFIED_PLAYER_REVIEW: Nets",
+    "MISSING_VERIFIED_PLAYER_REVIEW: Pistons",
+    "MISSING_VERIFIED_PLAYER_REVIEW: Spurs",
+    "NEXT_DAY_GAME_REQUIRES_RECHECK: Spurs win vs Pistons",
+    "NEXT_DAY_GAME_REQUIRES_RECHECK: Lakers win vs Hornets",
+    "NO_PROSPECTIVE_MARKET_EDGE_VALIDATION"
+  ],
+  "price_math": {
+    "gross_breakeven_probability": 0.398525,
+    "caveat": "Not a signal: no validated joint probability, fees or fill verification."
+  },
+  "joint_frequency": "NOT ESTIMATED: averaging leg probabilities would break same-game correlations."
+}

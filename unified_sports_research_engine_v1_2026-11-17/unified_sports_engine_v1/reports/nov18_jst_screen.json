@@ -1,0 +1,247 @@
+{
+  "asof_jst": "2026-11-18",
+  "fixture_count": 16,
+  "forecasts": [
+    {
+      "fixture_id": "NBA-2026-11-17-KNICKS-RAPTORS",
+      "sport": "NBA",
+      "matchup": "Knicks @ Raptors",
+      "tipoff_jst": "2026-11-18 09:30 JST",
+      "status": "RESEARCH_ONLY",
+      "model": "NBA_V3_LEGACY",
+      "market_forecasts": {
+        "home_win": {
+          "frequency": 0.4618,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        },
+        "away_win": {
+          "frequency": 0.5135,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        }
+      },
+      "mean_scores": [
+        108.43,
+        107.43
+      ],
+      "historical_data_through_et": "2026-11-15"
+    },
+    {
+      "fixture_id": "NBA-2026-11-17-TRAIL_BLAZERS-TIMBERWOLVES",
+      "sport": "NBA",
+      "matchup": "Trail Blazers @ Timberwolves",
+      "tipoff_jst": "2026-11-18 10:00 JST",
+      "status": "RESEARCH_ONLY",
+      "model": "NBA_V3_LEGACY",
+      "market_forecasts": {
+        "home_win": {
+          "frequency": 0.5594,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        },
+        "away_win": {
+          "frequency": 0.4148,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        }
+      },
+      "mean_scores": [
+        111.94,
+        114.97
+      ],
+      "historical_data_through_et": "2026-11-15"
+    },
+    {
+      "fixture_id": "NBA-2026-11-17-PISTONS-SPURS",
+      "sport": "NBA",
+      "matchup": "Pistons @ Spurs",
+      "tipoff_jst": "2026-11-18 10:00 JST",
+      "status": "RESEARCH_ONLY",
+      "model": "NBA_V3_LEGACY",
+      "market_forecasts": {
+        "home_win": {
+          "frequency": 0.7134,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        },
+        "away_win": {
+          "frequency": 0.2662,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        }
+      },
+      "mean_scores": [
+        108.62,
+        118.0
+      ],
+      "historical_data_through_et": "2026-11-15"
+    },
+    {
+      "fixture_id": "NBA-2026-11-17-JAZZ-CLIPPERS",
+      "sport": "NBA",
+      "matchup": "Jazz @ Clippers",
+      "tipoff_jst": "2026-11-18 12:30 JST",
+      "status": "RESEARCH_ONLY",
+      "model": "NBA_V3_LEGACY",
+      "market_forecasts": {
+        "home_win": {
+          "frequency": 0.6236,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        },
+        "away_win": {
+          "frequency": 0.3547,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        }
+      },
+      "mean_scores": [
+        110.09,
+        115.3
+      ],
+      "historical_data_through_et": "2026-11-15"
+    },
+    {
+      "fixture_id": "NBA-2026-11-17-HORNETS-LAKERS",
+      "sport": "NBA",
+      "matchup": "Hornets @ Lakers",
+      "tipoff_jst": "2026-11-18 13:00 JST",
+      "status": "RESEARCH_ONLY",
+      "model": "NBA_V3_LEGACY",
+      "market_forecasts": {
+        "home_win": {
+          "frequency": 0.8443,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        },
+        "away_win": {
+          "frequency": 0.1423,
+          "model_uncertainty": "NOT_PROSPECTIVELY_CALIBRATED",
+          "payout_ev_status": "NO_VERIFIED_LIVE_QUOTE"
+        }
+      },
+      "mean_scores": [
+        101.27,
+        118.17
+      ],
+      "historical_data_through_et": "2026-11-15"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-KINGS-BRUINS",
+      "sport": "NHL",
+      "matchup": "Kings @ Bruins",
+      "tipoff_jst": "2026-11-18 09:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-OILERS-PANTHERS",
+      "sport": "NHL",
+      "matchup": "Oilers @ Panthers",
+      "tipoff_jst": "2026-11-18 09:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-BLUE_JACKETS-ISLANDERS",
+      "sport": "NHL",
+      "matchup": "Blue Jackets @ Islanders",
+      "tipoff_jst": "2026-11-18 09:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-SABRES-FLYERS",
+      "sport": "NHL",
+      "matchup": "Sabres @ Flyers",
+      "tipoff_jst": "2026-11-18 09:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-SENATORS-JETS",
+      "sport": "NHL",
+      "matchup": "Senators @ Jets",
+      "tipoff_jst": "2026-11-18 09:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-CAPITALS-LIGHTNING",
+      "sport": "NHL",
+      "matchup": "Capitals @ Lightning",
+      "tipoff_jst": "2026-11-18 09:30 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-MAPLE_LEAFS-BLACKHAWKS",
+      "sport": "NHL",
+      "matchup": "Maple Leafs @ Blackhawks",
+      "tipoff_jst": "2026-11-18 09:30 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-DUCKS-BLUES",
+      "sport": "NHL",
+      "matchup": "Ducks @ Blues",
+      "tipoff_jst": "2026-11-18 10:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-PREDATORS-WILD",
+      "sport": "NHL",
+      "matchup": "Predators @ Wild",
+      "tipoff_jst": "2026-11-18 10:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-STARS-GOLDEN_KNIGHTS",
+      "sport": "NHL",
+      "matchup": "Stars @ Golden Knights",
+      "tipoff_jst": "2026-11-18 12:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    },
+    {
+      "fixture_id": "NHL-2026-11-17-FLAMES-SHARKS",
+      "sport": "NHL",
+      "matchup": "Flames @ Sharks",
+      "tipoff_jst": "2026-11-18 12:00 JST",
+      "status": "ABSTAIN",
+      "model": "NHL_SPORT_SPECIFIC_PROVISIONAL",
+      "market_forecasts": {},
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    }
+  ],
+  "caveats": [
+    "NBA data freezes Nov 15 ET",
+    "NHL/NFL missing historical game feeds",
+    "NO market quotes or fees",
+    "no verified positive expected value"
+  ]
+}

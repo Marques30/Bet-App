@@ -1,0 +1,17 @@
+{
+  "forecast_id":"unique-identifer",
+  "locked_at_iso8601":null,
+  "sport":"NBA",
+  "fixture_id":"NBA-2026-11-17-PISTONS-SPURS",
+  "market_type":"home_win",
+  "line":null,
+  "model_version":"unified_sports_engine_v1.0",
+  "model_estimate":null,
+  "estimated_interval":null,
+  "kalshi_ask_cents":null,
+  "all_fees_cents":null,
+  "quote_timestamp":null,
+  "settlement_rules_checked":false,
+  "actual_outcome":null,
+  "date_scored":null
+}

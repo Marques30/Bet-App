@@ -1,0 +1,17 @@
+{
+  "date_jst":"2026-11-18",
+  "NBA_ranked_by_exploratory_model_simulation":[
+    {"fixture":"Hornets @ Lakers","candidate":"Lakers moneyline","rough_frequency":0.844,"status":"RESEARCH_ONLY"},
+    {"fixture":"Pistons @ Spurs","candidate":"Spurs moneyline","rough_frequency":0.713,"status":"RESEARCH_ONLY","note":"Fox out; monitor lineup and ask"},
+    {"fixture":"Jazz @ Clippers","candidate":"Clippers moneyline","rough_frequency":0.624,"status":"RESEARCH_ONLY"},
+    {"fixture":"Trail Blazers @ Timberwolves","candidate":"Timberwolves moneyline","rough_frequency":0.559,"status":"LOWER_CONFIDENCE_RESEARCH_ONLY"},
+    {"fixture":"Knicks @ Raptors","candidate":"Knicks moneyline","rough_frequency":0.538,"status":"LOWER_CONFIDENCE_RESEARCH_ONLY"}
+  ],
+  "NHL_qualitative_only":[
+    {"fixture":"Kings @ Bruins","watch":"Bruins","forecast_probability":null,"status":"ABSTAIN_UNTRAINED_NHL_MODEL","reason":"stronger record but starting goalies unconfirmed"},
+    {"fixture":"Predators @ Wild","watch":"Wild","forecast_probability":null,"status":"ABSTAIN_UNTRAINED_NHL_MODEL","reason":"strong record; starter goalie unconfirmed"}
+  ],
+  "NFL_nov18_jst":"NO_GAME",
+  "next_NFL":"Colts @ Texans 2026-11-20 10:15 JST",
+  "recommendation":"No positive expected value established without a calibrated sport model, live executable quote and fees"
+}

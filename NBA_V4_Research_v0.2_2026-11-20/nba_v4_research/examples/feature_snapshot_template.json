@@ -1,0 +1,28 @@
+{
+  "captured_at_et": "",
+  "teams": {
+    "TeamName": {
+      "source_url": "",
+      "checked_at_et": "",
+      "availability_reviewed": false,
+      "team_pace": null,
+      "pace_sample_games": null,
+      "pace_source_url": "",
+      "players": [
+        {
+          "name": "",
+          "status": "questionable",
+          "baseline_minutes": null,
+          "expected_minutes": null,
+          "on_off_off_pts_per100": null,
+          "on_off_def_pts_allowed_per100": null,
+          "on_off_sample_minutes": null,
+          "metrics_source_url": "",
+          "metrics_checked_at_et": ""
+        }
+      ],
+      "pace_checked_at_et": ""
+    }
+  },
+  "warning": "Template only. Do not use imagined player names, statistics, URLs, or timestamps. Metrics must come from pregame sources."
+}

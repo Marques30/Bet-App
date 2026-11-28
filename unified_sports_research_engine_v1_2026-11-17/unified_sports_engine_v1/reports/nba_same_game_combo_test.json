@@ -1,0 +1,13 @@
+{
+  "status": "RESEARCH_ONLY_UNVALIDATED",
+  "joint_simulated_frequency": 0.3409,
+  "individual_simulated_frequencies": {
+    "Knicks-Raptors total under 244.5": 0.9294,
+    "Spurs win": 0.7142,
+    "Spurs win by 15 or less": 0.3671
+  },
+  "scenario_count": 50000,
+  "assumptions": "same-game results shared; different-game simulations independent",
+  "positive_edge_established": false,
+  "quote_status": "UNKNOWN_QUOTE_OR_FEES_NO_VALUE_CLAIM"
+}

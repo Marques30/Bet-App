@@ -1,0 +1,14 @@
+{
+  "status": "ABSTAIN_INCOMPLETE_CROSS_SPORT_MODELS",
+  "missing": [
+    {
+      "fixture_id": "NHL-2026-11-17-KINGS-BRUINS",
+      "reason": "INSUFFICIENT_NHL_HISTORY: 0 games / 0 dates; requires 100 games, 20 dates and >=16 teams"
+    }
+  ],
+  "modeled_individuals": {
+    "Spurs moneyline": 0.7142
+  },
+  "joint_probability": null,
+  "positive_edge_established": false
+}

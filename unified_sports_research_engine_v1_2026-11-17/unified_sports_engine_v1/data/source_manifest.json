@@ -1,0 +1,16 @@
+{
+  "generated_at_jst":"2026-11-17",
+  "nba_training_file":"legacy_nba_v3/games_2026_27_through_nov15.csv",
+  "nba_training_origin":"previous conversation-generated file, re-used without independent game-by-game audit",
+  "nba_results_through_et":"2026-11-15",
+  "nhl_training":"not available",
+  "nfl_training":"not available",
+  "fixtures_schedules":{
+    "NBA":"https://nbacalendar.com/schedule/2026-11-17/",
+    "NHL":"https://www.nhl-schedules.com/season/2026-2027/11/17/",
+    "NFL":"https://media.nfl.com/content/dam/communications/football-communications/2026/news/05%2014%2026%20-%202026%20NFL%20Schedule%20-%20By%20Week.pdf"
+  },
+  "starting_lineups_goalies_injuries":"not fully sourced at forecast time",
+  "kalshi_executable_quotes":"not available",
+  "trust":"research only; no validated prediction-market advantage"
+}

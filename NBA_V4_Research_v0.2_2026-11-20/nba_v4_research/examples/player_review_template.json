@@ -1,0 +1,10 @@
+{
+  "teams": {
+    "Spurs": {
+      "source_url": "",
+      "checked_at_et": "",
+      "availability_reviewed": false,
+      "notes": "List questionable/out players, projected minutes and likely replacements. Do not claim numerical model adjustments without a trained dataset."
+    }
+  }
+}

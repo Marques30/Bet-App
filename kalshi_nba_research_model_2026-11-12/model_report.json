@@ -1,0 +1,120 @@
+{
+  "source": "https://basketball.topical.live/games/",
+  "data_cutoff": "2026-11-10",
+  "games_used": 160,
+  "teams": 30,
+  "method": "Recency-weighted Gaussian score model with regularized team offense, opponent defense, home court, posterior coefficient uncertainty, correlated Student-t(8) score noise",
+  "priors": {
+    "league_ppg": 113.0,
+    "home_team_boost_per_score": 1.5,
+    "offense_defense_prior_sd": 8.0,
+    "recency_half_life_days": 20.0,
+    "scoring_noise_sd": 13.0
+  },
+  "backtest": {
+    "rolling_test_games": 104,
+    "rolling_test_team_scores": 208,
+    "model_score_MAE": 9.78,
+    "naive_score_MAE": 10.31,
+    "model_score_RMSE": 12.18,
+    "naive_score_RMSE": 12.79,
+    "model_winner_brier": 0.2087,
+    "naive_winner_brier": 0.2525,
+    "model_126point_brier": 0.1111,
+    "naive_126point_brier": 0.1092,
+    "team_score_residual_corr": 0.211,
+    "historical_true_under126_rate": 0.875
+  },
+  "team_stats": {
+    "Lakers": {
+      "games": 12,
+      "ppg": 122.1,
+      "points_allowed": 114.4,
+      "wins": 10
+    },
+    "Bucks": {
+      "games": 11,
+      "ppg": 106.3,
+      "points_allowed": 121.2,
+      "wins": 1
+    },
+    "Spurs": {
+      "games": 11,
+      "ppg": 118.7,
+      "points_allowed": 107.0,
+      "wins": 9
+    },
+    "Bulls": {
+      "games": 9,
+      "ppg": 112.7,
+      "points_allowed": 129.3,
+      "wins": 1
+    },
+    "Rockets": {
+      "games": 11,
+      "ppg": 115.5,
+      "points_allowed": 106.4,
+      "wins": 8
+    },
+    "Warriors": {
+      "games": 11,
+      "ppg": 120.4,
+      "points_allowed": 111.2,
+      "wins": 8
+    },
+    "Nuggets": {
+      "games": 9,
+      "ppg": 113.6,
+      "points_allowed": 112.8,
+      "wins": 5
+    },
+    "Grizzlies": {
+      "games": 10,
+      "ppg": 117.9,
+      "points_allowed": 110.8,
+      "wins": 7
+    }
+  },
+  "main": {
+    "probabilities": {
+      "Lakers win": 0.8119,
+      "Lakers do not win by 25+": 0.6988,
+      "Lakers win by 1 to 24": 0.5107,
+      "Spurs win": 0.8562,
+      "Rockets score 126 or fewer": 0.8567,
+      "DEN-MEM combined 244 or fewer": 0.8065
+    },
+    "joint_probability": 0.3009,
+    "joint_mc_successes": 66197,
+    "n_simulations": 220000,
+    "score_means": {
+      "Lakers vs Bucks": {
+        "away": 124.1,
+        "home": 108.6
+      },
+      "Spurs vs Bulls": {
+        "away": 130.2,
+        "home": 110.9
+      },
+      "Warriors vs Rockets": {
+        "away": 110.9,
+        "home": 112.0
+      },
+      "Nuggets vs Grizzlies": {
+        "away": 111.9,
+        "home": 114.6
+      }
+    },
+    "rho": 0.198,
+    "residual_sd": 13.0
+  },
+  "adverse_scenario_joint": 0.1692,
+  "favorable_scenario_joint": 0.3612,
+  "payout_illustration": {
+    "stake": 2000.0,
+    "payout": 4335.57,
+    "break_even_probability": 0.4613,
+    "base_expected_profit": -695.43,
+    "caveat": "Displayed quote, not confirmed fill; fees not separately established"
+  }
+}

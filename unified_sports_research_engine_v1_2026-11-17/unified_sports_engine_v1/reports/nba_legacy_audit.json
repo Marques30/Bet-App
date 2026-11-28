@@ -1,0 +1,43 @@
+{
+  "status": "REUSED_V3_RETROSPECTIVE_AUDIT_NOT_INDEPENDENT",
+  "cutoff": "2026-11-15",
+  "holdout_summary": {
+    "n_games": 37,
+    "n_game_dates": 5,
+    "mae_model_points": 9.38,
+    "mae_baseline_points": 10.258,
+    "by_market": {
+      "home_win": {
+        "n": 37,
+        "brier_model": 0.1968,
+        "brier_baseline": 0.2515,
+        "delta_baseline_minus_model": 0.0547,
+        "log_loss_model": 0.583,
+        "log_loss_baseline": 0.6962,
+        "observed_rate": 0.514,
+        "mean_model_probability": 0.468
+      },
+      "team": {
+        "n": 296,
+        "brier_model": 0.1418,
+        "brier_baseline": 0.1559,
+        "delta_baseline_minus_model": 0.0141,
+        "log_loss_model": 0.4455,
+        "log_loss_baseline": 0.4861,
+        "observed_rate": 0.608,
+        "mean_model_probability": 0.648
+      },
+      "total": {
+        "n": 111,
+        "brier_model": 0.141,
+        "brier_baseline": 0.1572,
+        "delta_baseline_minus_model": 0.0162,
+        "log_loss_model": 0.4468,
+        "log_loss_baseline": 0.4846,
+        "observed_rate": 0.577,
+        "mean_model_probability": 0.623
+      }
+    }
+  },
+  "warning": "Only 37 games / 5 dates; not proof of profitability"
+}

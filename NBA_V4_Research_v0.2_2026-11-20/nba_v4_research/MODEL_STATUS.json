@@ -1,0 +1,14 @@
+{
+  "version": "NBA V4 0.2 research",
+  "built_jst": "2026-11-20",
+  "games_total": 222,
+  "most_recent_final_et": "2026-11-18",
+  "historical_window_1_games": 37,
+  "historical_window_2_games": 25,
+  "test_count": 23,
+  "status": "PAPER_ONLY_ABSTAIN",
+  "player_adjusted_model_validated": false,
+  "pace_adjusted_model_validated": false,
+  "market_edge_established": false,
+  "historical_four_leg_joint_p": 0.37789
+}

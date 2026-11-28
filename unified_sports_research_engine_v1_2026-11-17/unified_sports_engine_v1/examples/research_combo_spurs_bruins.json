@@ -1,0 +1,10 @@
+{
+  "description": "Hypothetical cross-sport combo; abstains until NHL historical data and real market quotes are available",
+  "legs": [
+    {"name":"Spurs moneyline","fixture_id":"NBA-2026-11-17-PISTONS-SPURS","type":"home_win"},
+    {"name":"Bruins moneyline","fixture_id":"NHL-2026-11-17-KINGS-BRUINS","type":"home_win"}
+  ],
+  "cost_dollars":null,
+  "payout_dollars":null,
+  "fees_dollars":null
+}

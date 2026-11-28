@@ -1,0 +1,121 @@
+[
+  {
+    "sport": "NBA",
+    "away": "Knicks",
+    "home": "Raptors",
+    "tipoff_utc": "2026-11-18T00:30:00+00:00",
+    "id": "NBA-2026-11-17-KNICKS-RAPTORS"
+  },
+  {
+    "sport": "NBA",
+    "away": "Trail Blazers",
+    "home": "Timberwolves",
+    "tipoff_utc": "2026-11-18T01:00:00+00:00",
+    "id": "NBA-2026-11-17-TRAIL_BLAZERS-TIMBERWOLVES"
+  },
+  {
+    "sport": "NBA",
+    "away": "Pistons",
+    "home": "Spurs",
+    "tipoff_utc": "2026-11-18T01:00:00+00:00",
+    "id": "NBA-2026-11-17-PISTONS-SPURS"
+  },
+  {
+    "sport": "NBA",
+    "away": "Jazz",
+    "home": "Clippers",
+    "tipoff_utc": "2026-11-18T03:30:00+00:00",
+    "id": "NBA-2026-11-17-JAZZ-CLIPPERS"
+  },
+  {
+    "sport": "NBA",
+    "away": "Hornets",
+    "home": "Lakers",
+    "tipoff_utc": "2026-11-18T04:00:00+00:00",
+    "id": "NBA-2026-11-17-HORNETS-LAKERS"
+  },
+  {
+    "sport": "NHL",
+    "away": "Kings",
+    "home": "Bruins",
+    "tipoff_utc": "2026-11-18T00:00:00+00:00",
+    "id": "NHL-2026-11-17-KINGS-BRUINS"
+  },
+  {
+    "sport": "NHL",
+    "away": "Oilers",
+    "home": "Panthers",
+    "tipoff_utc": "2026-11-18T00:00:00+00:00",
+    "id": "NHL-2026-11-17-OILERS-PANTHERS"
+  },
+  {
+    "sport": "NHL",
+    "away": "Blue Jackets",
+    "home": "Islanders",
+    "tipoff_utc": "2026-11-18T00:00:00+00:00",
+    "id": "NHL-2026-11-17-BLUE_JACKETS-ISLANDERS"
+  },
+  {
+    "sport": "NHL",
+    "away": "Sabres",
+    "home": "Flyers",
+    "tipoff_utc": "2026-11-18T00:00:00+00:00",
+    "id": "NHL-2026-11-17-SABRES-FLYERS"
+  },
+  {
+    "sport": "NHL",
+    "away": "Senators",
+    "home": "Jets",
+    "tipoff_utc": "2026-11-18T00:00:00+00:00",
+    "id": "NHL-2026-11-17-SENATORS-JETS"
+  },
+  {
+    "sport": "NHL",
+    "away": "Capitals",
+    "home": "Lightning",
+    "tipoff_utc": "2026-11-18T00:30:00+00:00",
+    "id": "NHL-2026-11-17-CAPITALS-LIGHTNING"
+  },
+  {
+    "sport": "NHL",
+    "away": "Maple Leafs",
+    "home": "Blackhawks",
+    "tipoff_utc": "2026-11-18T00:30:00+00:00",
+    "id": "NHL-2026-11-17-MAPLE_LEAFS-BLACKHAWKS"
+  },
+  {
+    "sport": "NHL",
+    "away": "Ducks",
+    "home": "Blues",
+    "tipoff_utc": "2026-11-18T01:00:00+00:00",
+    "id": "NHL-2026-11-17-DUCKS-BLUES"
+  },
+  {
+    "sport": "NHL",
+    "away": "Predators",
+    "home": "Wild",
+    "tipoff_utc": "2026-11-18T01:00:00+00:00",
+    "id": "NHL-2026-11-17-PREDATORS-WILD"
+  },
+  {
+    "sport": "NHL",
+    "away": "Stars",
+    "home": "Golden Knights",
+    "tipoff_utc": "2026-11-18T03:00:00+00:00",
+    "id": "NHL-2026-11-17-STARS-GOLDEN_KNIGHTS"
+  },
+  {
+    "sport": "NHL",
+    "away": "Flames",
+    "home": "Sharks",
+    "tipoff_utc": "2026-11-18T03:00:00+00:00",
+    "id": "NHL-2026-11-17-FLAMES-SHARKS"
+  },
+  {
+    "sport": "NFL",
+    "away": "Colts",
+    "home": "Texans",
+    "tipoff_utc": "2026-11-20T01:15:00+00:00",
+    "id": "NFL-2026-11-19-COLTS-TEXANS"
+  }
+]

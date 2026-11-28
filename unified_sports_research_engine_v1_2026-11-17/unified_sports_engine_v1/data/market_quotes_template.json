@@ -1,0 +1,7 @@
+{
+  "instruction":"Enter only executable quotes, with timestamp and all fees. Never infer Kalshi combo payout by multiplying independent prices.",
+  "sample_illustration_not_live":{
+    "sport":"NBA", "fixture_id":"NBA-2026-11-17-PISTONS-SPURS", "type":"home_win",
+    "ask_cents":null,"estimated_fee_cents":null,"quote_observed_at_iso8601":null,"contract_rules_url":null
+  }
+}

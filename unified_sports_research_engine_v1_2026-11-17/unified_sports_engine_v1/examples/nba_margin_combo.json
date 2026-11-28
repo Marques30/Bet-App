@@ -1,0 +1,11 @@
+{
+  "description":"NBA same-game correlation test, not a betting recommendation",
+  "legs":[
+    {"name":"Spurs win","fixture_id":"NBA-2026-11-17-PISTONS-SPURS","type":"home_win"},
+    {"name":"Spurs win by 15 or less","fixture_id":"NBA-2026-11-17-PISTONS-SPURS","type":"home_win_margin_at_most","line":15},
+    {"name":"Knicks-Raptors total under 244.5","fixture_id":"NBA-2026-11-17-KNICKS-RAPTORS","type":"game_under","line":244.5}
+  ],
+  "cost_dollars":null,
+  "payout_dollars":null,
+  "fees_dollars":null
+}
